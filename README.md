@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi there 👋 I'm Nisha
 
-<!--
-**NishaDayashankarGupta/NishaDayashankarGupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontent Developer @Epitoza | Passionate about Web Design
 
-Here are some ideas to get you started:
+##About Me 
+-Currently working at Epitoza Infotect Solutions. 
+-Based in Wagle Estate, Thane, Maharashtra.
+-I love creating clean, Responsive and user-friendly interfaces. 
+-Ask me about HTML,CSS,Js and WordPress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Tech Stack HTML | CSS | JavaScript | WordPress | GIT | GitHub
+
+
+- 🌱 I’m currently learning
+- React.js basics
+- responsive web design
+- Improving UI/UX skills.
+  
+- 👯 I’m looking to collaborate on
+- Frontend projects
+- WordPress custom themes
+
+- 💬 Ask me about
+- HTML
+- CSS
+- JavaScript
+- Wordpress
+
+- 📫 How to reach me:
+- Email: [nishagupta52867@gmail.com]
+
+
