@@ -1,32 +1,13 @@
-## Hi there 👋 I'm Nisha
+# Hi, I'm Nisha 👋
+Frontend Developer at Epitoza Infotech Solutions, Thane | Learning Full-Stack (MERN)
 
-Frontent Developer @Epitoza | Passionate about Web Design
+## 🛠 Tech Stack
+HTML5 · CSS3 · JavaScript · React.js · Tailwind CSS · Node.js · Express.js · MongoDB · Git · WordPress
 
-##About Me 
--Currently working at Epitoza Infotect Solutions. 
--Based in Wagle Estate, Thane, Maharashtra.
--I love creating clean, Responsive and user-friendly interfaces. 
--Ask me about HTML,CSS,Js and WordPress.
+## 🚀 Projects
+- [Gajanan Dental Care](https://gajanan-dental-care.vercel.app) – React clinic website
+- [Nexus Services](https://logistick.netlify.app) – Logistics website (Figma to code)
+- Task Management API – Node.js, Express, MongoDB (in progress)
 
-##Tech Stack HTML | CSS | JavaScript | WordPress | GIT | GitHub
-
-
-- 🌱 I’m currently learning
-- React.js basics
-- responsive web design
-- Improving UI/UX skills.
-  
-- 👯 I’m looking to collaborate on
-- Frontend projects
-- WordPress custom themes
-
-- 💬 Ask me about
-- HTML
-- CSS
-- JavaScript
-- Wordpress
-
-- 📫 How to reach me:
-- Email: [nishagupta52867@gmail.com]
-
-
+## 📫 Contact
+nishagupta52867@gmail.com · [LinkedIn](https://www.linkedin.com/in/nisha-gupta-b813312a3)
